@@ -1,6 +1,7 @@
 # Bayan: Bilingual Citizen-Feedback Intelligence
 
 Final project for **Natural Language Processing with Transformers**, SDAIA Academy.
+https://github.com/SDAIAAcademy
 
 **By:** Noor Alenezi
 
