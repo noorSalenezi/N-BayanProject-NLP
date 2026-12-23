@@ -2,7 +2,7 @@
 
 Final project for **Natural Language Processing with Transformers**, SDAIA Academy.
 
-**Team:** Noor Alenezi
+**By:** Noor Alenezi
 
 ## Project Overview
 
